@@ -1,0 +1,14 @@
+Pet ownership descriptive analysis
+Usable geography records: 49
+Blank location records removed: 1
+Dogs higher: 39 | Cats higher: 9 | Tie: 1
+Mean dog ownership (equal geography weights): 36.97%
+Mean cat ownership (equal geography weights): 31.64%
+Pearson correlation: 0.376745
+Pearson correlation without D.C. (sensitivity check): 0.148091
+Equal-rate geography: Delaware
+Top overall pet ownership: Vermont (70.8%)
+Largest positive dog-cat gap: Arkansas (+17.3 pp)
+Largest negative dog-cat gap: Maine, Vermont (-11.8 pp)
+Runtime: R version 4.5.2 (2025-10-31) | ggplot2 4.0.1
+Interpretation: descriptive association only, not household-weighted or causal.
