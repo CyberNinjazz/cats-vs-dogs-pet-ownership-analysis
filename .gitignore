@@ -1,0 +1,8 @@
+# Local-only input and original coursework (publication rights not confirmed)
+data/*
+!data/README.md
+original_coursework/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
